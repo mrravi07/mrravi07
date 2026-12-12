@@ -1,234 +1,142 @@
 <div align="center">
 
-# Ravi Kumar Singh
-
-### Data Analyst | Data Engineer
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:0284C7&height=210&section=header&text=Ravi%20Kumar%20Singh&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Data%20Analyst%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Data%20Engineer&descAlignY=60&descSize=16&animation=fadeIn" alt="Ravi Kumar Singh Header"/>
 
 <p>
-Transforming raw data into actionable insights and building reliable, scalable data pipelines.
+  <strong>Turning raw data into measurable revenue decisions & production-grade analytics pipelines.</strong>
 </p>
 
 <p>
-<a href="https://www.linkedin.com/in/ravi-kumar-singh-99777a2a6">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://mrravi07.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://github.com/mrravi07">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="mailto:techravirajput@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+  <a href="https://mrravi07.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ravi-kumar-singh-99777a2a6">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:techravirajput@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL_ME-1E293B?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=mrravi07&style=for-the-badge&color=0284C7&label=VIEWS" alt="Profile Views"/>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=mrravi07&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS" alt="Profile Views"/>
+<p>
+  <sub>Open to <strong>Full-Time Roles (DA / BA / DE)</strong> &amp; <strong>Contract / Freelance Analytics Engagements</strong> · <a href="https://mrravi07.vercel.app/">View Dashboards &amp; Download Resume →</a></sub>
+</p>
 
 </div>
 
 ---
 
-## About Me
-
-I’m a **Data Analyst & Data Engineer** focused on transforming raw and complex datasets into meaningful business insights and reliable, analytics-ready data systems.
-
-I work across **data analytics, business intelligence, ETL/ELT, data transformation, data quality, distributed processing, and workflow orchestration**.
-
-My technical stack includes **Python, SQL, Power BI, PostgreSQL, Pandas, NumPy, PySpark, Apache Spark, Apache Airflow, Databricks, and Azure**.
-
-My work includes projects involving **A/B testing, cohort and retention analysis, customer analytics, revenue analytics, Power BI dashboards, scalable data pipelines, and AI-powered ETL monitoring**.
-
-I focus on building solutions that are **reliable, scalable, observable, and designed to turn data into meaningful business outcomes**.
-
----
-
-## Tools & Technologies
-
-### Data Analytics & Business Intelligence
-
-<p align="left">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white"/>
-</p>
-
-### Data Engineering & Cloud
-
-<p align="left">
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spark%20SQL-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/ETL%2FELT-0A66C2?style=flat-square&logoColor=white"/>
-</p>
-
-### Development & AI
-
-<p align="left">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-</p>
-
----
-
-## Featured Projects
-
-### A/B Testing & User Retention Analytics
-
-**Python · SQL · PostgreSQL · Power BI · Statistics**
-
-An end-to-end analytics project focused on evaluating an A/B experiment, measuring conversion performance, analyzing user behavior, and understanding cohort-based retention.
-
-**Key Highlights**
-
-- Analyzed **50,000 users**
-- Processed **227,150 events**
-- Analyzed **3,752 orders**
-- Performed Sample Ratio Mismatch validation
-- Compared control and treatment conversion rates
-- Calculated absolute and relative conversion lift
-- Performed statistical significance testing
-- Conducted weekly cohort retention analysis
-- Built funnel, segment, KPI, and cohort datasets
-- Integrated PostgreSQL directly with Power BI
-
-**Key Result:** Treatment conversion increased from **6.836% to 8.172%**, representing a **19.54% relative lift**.
-
-<p>
-<a href="https://github.com/mrravi07">
-<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
----
-
-### Automated ETL Pipeline with AI-Powered Error Detection & Monitoring
-
-**Python · PySpark · Apache Airflow · SQL · Machine Learning**
-
-An automated ETL pipeline designed to process data through ingestion, validation, transformation, monitoring, and anomaly detection.
-
-**Key Highlights**
-
-- Multi-source data ingestion
-- Automated schema validation
-- Data quality checks
-- Data drift detection
-- ML-based anomaly detection
-- Pipeline health monitoring
-- Automated failure alerts
-- Retry and recovery workflows
-- Apache Airflow orchestration
-- PySpark-based data transformation
-
-<p>
-<a href="https://github.com/mrravi07/ai-etl-pipeline-anomaly-monitoring">
-<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
----
-
-### Customer 360 & Revenue Analytics
-
-**Python · SQL · PostgreSQL · Power BI**
-
-A customer analytics solution focused on understanding customer behavior, revenue performance, business KPIs, segmentation, and actionable insights.
-
-**Key Highlights**
-
-- Built customer-level analytical datasets
-- Performed data cleaning and transformation
-- Developed SQL-based business KPIs
-- Analyzed customer revenue and purchasing behavior
-- Created analytical views in PostgreSQL
-- Developed Power BI dashboards
-- Generated actionable customer and revenue insights
-
----
-
-### Scalable E-Commerce Data Pipeline
-
-**PySpark · Apache Spark · Airflow · Databricks · SQL**
-
-A scalable data engineering pipeline focused on distributed processing, transformation, workflow orchestration, and analytics-ready datasets.
-
-**Key Highlights**
-
-- Distributed processing using Apache Spark
-- PySpark data transformations
-- Apache Airflow workflow orchestration
-- Databricks-based processing
-- Spark SQL analytics
-- Structured analytics-ready datasets
-
-<p>
-<a href="https://github.com/mrravi07/ecommerce-pipeline">
-<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
----
-
-### Election Exit Poll – General Election 2019
-
-**Python · Django · SQL · HTML · CSS · JavaScript**
-
-A Django-based election exit poll application developed to collect, process, analyze, and visualize exit poll data related to the **General Election 2019**.
-
-**Key Highlights**
-
-- Developed a web-based election exit poll application
-- Implemented structured data collection and processing workflows
-- Analyzed election-related polling data
-- Created database-backed application workflows
-- Integrated data analysis and visualization into a web application
-
-<p>
-<a href="https://github.com/mrravi07/ExitPollPro-Django">
-<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
----
-
-## GitHub Analytics
+### Impact at a Glance
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mrravi07&show_icons=true&hide_border=true&title_color=0A66C2&icon_color=0A66C2&text_color=444444&bg_color=f6f8fa&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrravi07&layout=compact&hide_border=true&title_color=0A66C2&text_color=444444&bg_color=f6f8fa&langs_count=8" alt="Top Languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=mrravi07&theme=default&hide_border=true&ring=0A66C2&fire=0A66C2&currStreakLabel=0A66C2&sideLabels=444444&dates=888888&background=f6f8fa" alt="GitHub Streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mrravi07&theme=minimal&hide_border=true&color=0A66C2&line=0A66C2&point=0A66C2&area=true&area_color=dce8f8" width="95%" alt="Contribution Graph"/>
+| `+19.54%` Relative Lift | `99.2%` Pipeline Reliability | `10+` Churn Drivers | `3` Verified Internships |
+| :---: | :---: | :---: | :---: |
+| A/B Experimentation across **50,000 users** (`p ≈ 1e-8`) | AI-monitored **PySpark & Airflow** ETL orchestration | SQL window modeling & **3 retention strategies** | **Bold Analytics · Bluestock · CodeAlpha** |
 
 </div>
 
 ---
 
+### Core Focus
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Analytics &amp; Business Intelligence</h4>
+      <ul>
+        <li><strong>Experimentation &amp; Growth:</strong> A/B testing, SRM validation, statistical significance, and cohort retention modeling.</li>
+        <li><strong>Revenue &amp; Customer Strategy:</strong> Churn driver diagnostics, funnel analytics, and SQL-backed KPI frameworks.</li>
+        <li><strong>Executive BI:</strong> Star-schema data modeling and live PostgreSQL-connected Power BI dashboards.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Data Engineering &amp; Cloud</h4>
+      <ul>
+        <li><strong>Scalable Pipelines:</strong> End-to-end ETL/ELT architectures using Python, PySpark, Apache Spark, and Databricks.</li>
+        <li><strong>Orchestration &amp; Reliability:</strong> Automated Apache Airflow DAGs with retry, recovery, and alerting workflows.</li>
+        <li><strong>Data Observability:</strong> Schema enforcement, data drift checks, and ML-powered anomaly detection.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Featured Projects
+
+| Project | Focus Area | Core Stack | Verified Impact | Repo |
+| :--- | :--- | :--- | :--- | :---: |
+| **A/B Testing & User Retention** | Experimentation & BI | Python · SQL · PostgreSQL · Power BI | **6.836% → 8.172%** conv. (`+19.54%` lift, 50K users) | [Code ↗](https://github.com/mrravi07/ab-testing-retention-analytics) |
+| **AI-Powered ETL & Anomaly Monitor** | Data Engineering & ML | Python · PySpark · Airflow · SQL | **99.2%** pipeline success with drift & anomaly alerts | [Code ↗](https://github.com/mrravi07/ai-etl-pipeline-anomaly-monitoring) |
+| **Customer Churn & Revenue Analysis** | Revenue Analytics | SQL · PostgreSQL · Python · Power BI | **10+ churn drivers** & **3 retention strategies** | [Code ↗](https://github.com/mrravi07/customer-churn-revenue-analysis) |
+| **Retail Sales & Marketing Intelligence** | Commercial BI | Power BI · SQL · Python | **15K** txns · **2K** customers · **100** reps · **50** campaigns | [Code ↗](https://github.com/mrravi07/retail-sales-intelligence-dashboard) |
+| **Scalable E-Commerce Pipeline** | Distributed ETL | PySpark · Spark SQL · Airflow · Databricks | End-to-end distributed batch analytics warehouse | [Code ↗](https://github.com/mrravi07/ecommerce-pipeline) |
+
+<details>
+  <summary><strong>Explore Project Architecture &amp; Technical Highlights</strong></summary>
+  <br/>
+
+  **1. [A/B Testing & User Retention Analytics](https://github.com/mrravi07/ab-testing-retention-analytics)**
+  - Processed **50,000 users** (25K Control vs. 25K Treatment), **227,150 events**, and **3,752 orders** with Sample Ratio Mismatch validation.
+  - Built weekly cohort retention, funnel drop-off, and segment KPI views in PostgreSQL directly integrated with Power BI (`+1.336 pp`, `p ≈ 1e-8`).
+
+  **2. [Automated ETL Pipeline with AI-Powered Error Detection & Monitoring](https://github.com/mrravi07/ai-etl-pipeline-anomaly-monitoring)**
+  - Designed multi-source ingestion, automated schema validation, data quality gates, and ML anomaly/drift detection.
+  - Orchestrated PySpark transformations in Apache Airflow with automated failure alerts and recovery workflows (**99.2%** reliability).
+
+  **3. [Customer Churn & Revenue Analysis](https://github.com/mrravi07/customer-churn-revenue-analysis)**
+  - Authored analytical PostgreSQL views using CTEs and window functions (`RANK`, `LAG`, `LEAD`) to segment high-risk revenue cohorts.
+  - Translated **10+ churn indicators** into **3 actionable retention strategies** visualized in executive Power BI dashboards.
+
+  **4. [Retail Sales & Marketing Intelligence Dashboard](https://github.com/mrravi07/retail-sales-intelligence-dashboard)**
+  - Modeled **15,000 transactions**, **2,000 customers**, **100 sales reps**, and **50 campaigns** into a clean star-schema BI layer tracking revenue growth and campaign ROI.
+
+  **5. [Scalable E-Commerce Data Pipeline](https://github.com/mrravi07/ecommerce-pipeline)**
+  - Implemented distributed PySpark transformations and Spark SQL analytics on Databricks, scheduled and monitored via Apache Airflow.
+</details>
+
+---
+
+### Experience & Certifications
+
+| Role | Organization | Duration | Verification ID |
+| :--- | :--- | :--- | :--- |
+| **Data Analyst Intern** | Bold Analytics | Aug 2026 – Oct 2026 | `BFDA73345` |
+| **Data Analyst Intern** | Bluestock FinTech | Jul 2026 – Sep 2026 | `BFDA121811` |
+| **Data Science Intern** | CodeAlpha | Jun 2025 – Jul 2025 | `CA/JU1/2059` |
+
+- **Google — Prompt Design in Vertex AI Skill Badge** *(Sep 2025)* · `81632026-7bb2-4240-9144-6b6ce4cfa1d3`
+- **Google — Introduction to Generative AI** *(Sep 2025)* · `18136097`
+
+---
+
+### Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Analytics & BI** | [https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB] [https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8] [https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=60A5FA] [https://img.shields.io/badge/Power_BI-0F172A?style=flat-square&logo=powerbi&logoColor=F2C811] [https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=E2E8F0] [https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=38BDF8] [https://img.shields.io/badge/Matplotlib-0F172A?style=flat-square&logo=plotly&logoColor=60A5FA] [https://img.shields.io/badge/Seaborn-0F172A?style=flat-square&logoColor=white] |
+| **Data Engineering & Cloud** | [https://img.shields.io/badge/PySpark-0F172A?style=flat-square&logo=apachespark&logoColor=E25A1C] [https://img.shields.io/badge/Apache_Spark-0F172A?style=flat-square&logo=apachespark&logoColor=E25A1C] [https://img.shields.io/badge/Apache_Airflow-0F172A?style=flat-square&logo=apacheairflow&logoColor=017CEE] [https://img.shields.io/badge/Databricks-0F172A?style=flat-square&logo=databricks&logoColor=FF3621] [https://img.shields.io/badge/Microsoft_Azure-0F172A?style=flat-square&logo=microsoftazure&logoColor=38BDF8] [https://img.shields.io/badge/Spark_SQL-0F172A?style=flat-square&logo=apachespark&logoColor=F97316] [https://img.shields.io/badge/ETL%2FELT-0F172A?style=flat-square&logoColor=38BDF8] |
+| **Backend, AI & Tooling** | [https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=009688] [https://img.shields.io/badge/Django-0F172A?style=flat-square&logo=django&logoColor=4ADE80] [https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=F59E0B] [https://img.shields.io/badge/LangChain-0F172A?style=flat-square&logo=langchain&logoColor=38BDF8] [https://img.shields.io/badge/LangGraph-0F172A?style=flat-square&logo=langchain&logoColor=38BDF8] [https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED] [https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032] [https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=FCC624] |
+
+---
+
+### GitHub Analytics
+
 <div align="center">
 
-**Data Analytics · Data Engineering · Python · SQL · Power BI · ETL · PySpark · Apache Spark · Airflow · Databricks · Azure**
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mrravi07&show_icons=true&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&bg_color=0F172A&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrravi07&layout=compact&hide_border=true&title_color=38BDF8&text_color=E2E8F0&bg_color=0F172A&langs_count=8" alt="Top Languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=mrravi07&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="GitHub Streak"/>
+
+<br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=mrravi07&bg_color=0F172A&color=94A3B8&line=38BDF8&point=F8FAFC&area=true&area_color=1E3A8A&hide_border=true" alt="Contribution Graph"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E3A8A,100:0B1120&height=110&section=footer" alt="Footer"/>
 
 </div>
