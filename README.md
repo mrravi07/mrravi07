@@ -12,8 +12,14 @@
   <a href="https://mrravi07.vercel.app/">
     <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio"/>
   </a>
+  <a href="https://career-os-indol-three.vercel.app/">
+    <img src="https://img.shields.io/badge/CAREER_OS_APP-0F172A?style=for-the-badge&logo=pwa&logoColor=38BDF8" alt="Career OS"/>
+  </a>
   <a href="https://www.linkedin.com/in/ravi-kumar-singh-99777a2a6">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.fiverr.com/techno_ravi">
+    <img src="https://img.shields.io/badge/FIVERR-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/>
   </a>
   <a href="mailto:techravirajput@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL_ME-1E293B?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email"/>
@@ -105,7 +111,7 @@
       <p>
         <img src="https://img.shields.io/badge/PySpark-0F172A?style=flat-square&logo=apachespark&logoColor=E25A1C" alt="PySpark"/>
         <img src="https://img.shields.io/badge/Airflow-0F172A?style=flat-square&logo=apacheairflow&logoColor=017CEE" alt="Airflow"/>
-        <img src="https://img.shields.io/badge/ML_Monitoring-0F172A?style=flat-square&logoColor=38BDF8" alt="ML"/>
+        <img src="https://img.shields.io/badge/ML_Monitoring-0F172A?style=flat-square" alt="ML"/>
       </p>
       <p>Automated multi-source ETL pipeline with schema validation, data quality gates, drift checks, ML anomaly detection, and self-healing Airflow orchestration.</p>
       <p><strong>Impact:</strong> Sustained <strong>99.2% pipeline execution reliability</strong> with automated failure alerts and recovery.</p>
@@ -216,7 +222,7 @@
       <img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=E2E8F0" alt="Pandas"/>
       <img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" alt="NumPy"/>
       <img src="https://img.shields.io/badge/Matplotlib-0F172A?style=for-the-badge&logo=plotly&logoColor=60A5FA" alt="Matplotlib"/>
-      <img src="https://img.shields.io/badge/Seaborn-0F172A?style=for-the-badge&logoColor=white" alt="Seaborn"/>
+      <img src="https://img.shields.io/badge/Seaborn-0F172A?style=for-the-badge" alt="Seaborn"/>
     </td>
   </tr>
   <tr>
@@ -228,7 +234,7 @@
       <img src="https://img.shields.io/badge/Databricks-0F172A?style=for-the-badge&logo=databricks&logoColor=FF3621" alt="Databricks"/>
       <img src="https://img.shields.io/badge/Microsoft_Azure-0F172A?style=for-the-badge&logo=microsoftazure&logoColor=38BDF8" alt="Azure"/>
       <img src="https://img.shields.io/badge/Spark_SQL-0F172A?style=for-the-badge&logo=apachespark&logoColor=F97316" alt="Spark SQL"/>
-      <img src="https://img.shields.io/badge/ETL%2FELT-0F172A?style=for-the-badge&logoColor=38BDF8" alt="ETL/ELT"/>
+      <img src="https://img.shields.io/badge/ETL%2FELT-0F172A?style=for-the-badge" alt="ETL/ELT"/>
     </td>
   </tr>
   <tr>
